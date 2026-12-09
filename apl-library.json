@@ -1,20 +1,20 @@
 {
-  "name": "gridstatusio",
-  "package": "gridstatusio",
-  "version": "1.0.0",
-  "title": "مكتبة gridstatusio — مكتبة gridstatusio للغة APL للغة APL",
-  "description": "مكتبة gridstatusio للغة APL. كلمات عربية للغة APL تلف حزمة gridstatusio.",
-  "entry": "gridstatusio_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "gridstatusio"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "gridstatusio"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-gridstatusio"
+ "name": "gridstatusio",
+ "package": "gridstatusio",
+ "version": "1.0.0",
+ "title": "مكتبة gridstatusio للغة APL",
+ "description": "مكتبة gridstatusio للغة APL. كلمات عربية للغة APL تلف حزمة gridstatusio.",
+ "entry": "gridstatusio_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "gridstatusio"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "gridstatusio"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-gridstatusio"
 }
