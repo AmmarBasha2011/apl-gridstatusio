@@ -3,7 +3,7 @@
  "package": "gridstatusio",
  "version": "1.0.0",
  "title": "مكتبة gridstatusio للغة APL",
- "description": "مكتبة gridstatusio للغة APL. كلمات عربية للغة APL تلف حزمة gridstatusio.",
+ "description": "جلب بيانات أسواق الكهرباء من GridStatus بأسماء عربية: الاستعلام واستخدام الواجهة.",
  "entry": "gridstatusio_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
